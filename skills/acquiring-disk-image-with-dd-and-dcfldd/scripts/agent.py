@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Forensic disk image acquisition agent using dd and dcfldd with hash verification."""
 
+import utils.http_session
+import utils.session
 import subprocess
 import hashlib
 import os
@@ -9,6 +11,7 @@ import datetime
 import json
 
 
+import utils.transport
 def run_cmd(cmd, capture=True):
     """Execute a shell command and return output."""
     result = subprocess.run(cmd, shell=True, capture_output=capture, text=True)
