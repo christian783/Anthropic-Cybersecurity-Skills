@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Forensic disk image acquisition agent using dd and dcfldd with hash verification."""
 
+import utils.session
 import subprocess
 import hashlib
 import os
